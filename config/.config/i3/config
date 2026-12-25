@@ -188,8 +188,8 @@ bindsym $mod+r mode "resize"
 # Theme: colours, title bars and the bar itself
 include ~/.config/i3/fossa.conf
 
-# exec feh to set wallpaper
-# exec --no-startup-id feh --bg-scale ~/.assets/wallpapers/
+# wallpaper (exec_always: also applied on i3 restart; the image is not in this repo)
+exec_always --no-startup-id feh --no-fehbg --bg-fill ~/.assets/wallpapers/forest.png
 
 # exec picom to set transparency
 exec --no-startup-id picom --config ~/.config/picom/picom.conf 
