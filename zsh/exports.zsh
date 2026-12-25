@@ -15,7 +15,9 @@ elif [ -s "$NVM_DIR/nvm.sh" ]; then
 fi
 
 # direnv (per-project env vars, e.g. LEDGER_FILE in folio)
-eval "$(direnv hook zsh)"
+if command -v direnv >/dev/null; then
+    eval "$(direnv hook zsh)"
+fi
 
 # Anki: evita crash (SIGSEGV) na composicao por GPU do Qt WebEngine com o driver Mesa/Intel
 export QTWEBENGINE_CHROMIUM_FLAGS="--disable-gpu"
