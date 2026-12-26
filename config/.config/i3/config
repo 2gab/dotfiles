@@ -189,7 +189,7 @@ bindsym $mod+r mode "resize"
 include ~/.config/i3/fossa.conf
 
 # wallpaper (exec_always: also applied on i3 restart; image in the assets package)
-exec_always --no-startup-id feh --no-fehbg --bg-fill ~/.assets/wallpapers/20261113.png
+exec_always --no-startup-id feh --no-fehbg --bg-fill ~/.assets/wallpapers/20261113.jpg
 
 # exec picom to set transparency
 exec --no-startup-id picom --config ~/.config/picom/picom.conf 
